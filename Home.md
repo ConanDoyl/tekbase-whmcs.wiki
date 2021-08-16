@@ -1,6 +1,6 @@
 ## Tekbase for WHMCS
 
-With this modules you're able to manage your customer licenses. You can add, delete, lock/unlock or upgrade a license. 
+With this module you're able to manage your customer licenses. You can add, delete, lock/unlock or upgrade a license. 
 The Module requires at least one product, we prefer to create both types.
 
 This Module has been written by me, Thomas Brinkmann. I'm a Developer and System-Administrator of [DeinServerHost.de](https://DeinServerHost.de).
